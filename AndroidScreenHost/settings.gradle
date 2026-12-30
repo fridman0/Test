@@ -1,0 +1,5 @@
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS); repositories { google(); mavenCentral() } }
+rootProject.name = 'AndroidScreenHost'
+include ':app', ':moonlighthost'
+project(':moonlighthost').projectDir = file('external/moonlight-host-android/moonlighthost')
